@@ -367,6 +367,7 @@ input[type=file]{font:inherit;max-width:100%}
 .ab-sub{margin:4px 0 10px;color:var(--muted);font-weight:600}
 .ab-intro{line-height:1.6;margin:0 0 8px}
 .sheet.about h3{margin:14px 0 6px}
+.ab-lic{font-size:14px;line-height:1.5;opacity:.85}.ab-lic p{margin:0 0 6px}
 .ab-list{margin:0;padding-inline-start:20px;display:flex;flex-direction:column;gap:7px;line-height:1.55}
 .ab-credit{margin:18px 0 0;padding-top:12px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;line-height:1.7}
 .ab-credit a{color:var(--k-blue);font-weight:600}
@@ -4141,7 +4142,7 @@ const ABOUT = {
       ['A simulator built in', 'No robot at hand? The same program runs on a virtual EV3: press, turn and slide the sensors and motors, and watch the screen, light and sound respond.'],
       ['Made for the classroom', 'Hebrew, Arabic, Spanish and English with full right-to-left support, a guide to every block with ready examples, a pictured Ports window, and a file manager with backup and restore.'],
       ['A bridge to text coding', 'Every program is also shown in Python, so students see how blocks become code.']],
-    credit: 'Developed with the help of Claude by Moshe Haimovich'},
+    credit: 'Developed by Moshe Haimovich'},
   he: {title: 'אודות EV3KIDS', sub: 'תכנות בלבנים ל-LEGO® MINDSTORMS® EV3',
     intro: 'EV3KIDS מעניקה חיים חדשים לערכות LEGO MINDSTORMS EV3 Education. היא פועלת בדפדפן Chrome או Edge, ב-Windows וב-Chromebook. כל התוכנה היא קובץ אחד: לא מתקינים דבר על המחשב או על ה-EV3, והיא עובדת עם הקושחה המקורית של הבקר.',
     head: 'מה מייחד אותה',
@@ -4151,7 +4152,7 @@ const ABOUT = {
       ['סימולטור מובנה', 'אין רובוט בהישג יד? אותה תוכנית רצה על EV3 מדומה: לוחצים, מסובבים ומזיזים את החיישנים והמנועים, ורואים את המסך, הנורית והצליל מגיבים.'],
       ['בנוי לכיתה', 'עברית, ערבית, ספרדית ואנגלית עם תמיכה מלאה מימין לשמאל, מדריך לכל לבנה עם דוגמאות מוכנות, חלון יציאות עם תמונות, וניהול קבצים עם גיבוי ושחזור.'],
       ['גשר לתכנות בטקסט', 'כל תוכנית מוצגת גם בפייתון, כך שהתלמידים רואים איך הלבנים הופכות לקוד.']],
-    credit: 'פותח בעזרת קלוד על ידי משה חיימוביץ'},
+    credit: 'פותח על ידי משה חיימוביץ'},
   ar: {title: 'حول EV3KIDS', sub: 'البرمجة باللبنات لـ LEGO® MINDSTORMS® EV3',
     intro: 'EV3KIDS يمنح مجموعات LEGO MINDSTORMS EV3 التعليمية حياة جديدة. يعمل في متصفح Chrome أو Edge على Windows وChromebook. التطبيق كله ملف واحد: لا يُثبَّت شيء على الحاسوب أو على EV3، ويعمل مع البرنامج الثابت الأصلي لوحدة التحكم.',
     head: 'ما الذي يميّزه',
@@ -4161,7 +4162,7 @@ const ABOUT = {
       ['محاكٍ مدمج', 'لا يوجد روبوت؟ يعمل البرنامج نفسه على EV3 افتراضي: اضغط المستشعرات والمحركات وأدِرها وحرّكها، وشاهد الشاشة والمصباح والصوت تستجيب.'],
       ['مصمَّم للصف', 'العبرية والعربية والإسبانية والإنجليزية مع دعم كامل للكتابة من اليمين إلى اليسار، ودليل لكل لبنة مع أمثلة جاهزة، ونافذة منافذ بالصور، وإدارة ملفات مع نسخ احتياطي واستعادة.'],
       ['جسر إلى البرمجة النصية', 'يُعرض كل برنامج أيضًا بلغة بايثون، فيرى الطلاب كيف تتحوّل اللبنات إلى شيفرة.']],
-    credit: 'طُوِّر بمساعدة Claude بواسطة موشيه حاييموفيتش'},
+    credit: 'طوّره موشيه حاييموفيتش'},
   es: {title: 'Acerca de EV3KIDS', sub: 'Programación por bloques para LEGO® MINDSTORMS® EV3',
     intro: 'EV3KIDS da una segunda vida a los sets LEGO MINDSTORMS EV3 Education. Funciona en Chrome o Edge, en Windows y Chromebook. Es un solo archivo: no se instala nada en la computadora ni en el EV3, y funciona con el firmware original del ladrillo.',
     head: 'Qué la hace única',
@@ -4171,8 +4172,10 @@ const ABOUT = {
       ['Simulador incluido', '¿No hay robot a mano? El mismo programa funciona en un EV3 virtual: pulsa, gira y desliza los sensores y motores, y mira cómo responden la pantalla, la luz y el sonido.'],
       ['Hecha para el aula', 'Hebreo, árabe, español e inglés con soporte completo de derecha a izquierda, una guía de cada bloque con ejemplos listos, una ventana de puertos con imágenes y un gestor de archivos con copia de seguridad y restauración.'],
       ['Un puente hacia el código', 'Cada programa se muestra también en Python, para que los alumnos vean cómo los bloques se convierten en código.']],
-    credit: 'Desarrollado con la ayuda de Claude por Moshe Haimovich'}
+    credit: 'Desarrollado por Moshe Haimovich'}
 };
+/* v32: terms of use in the About window */
+const ABOUT_LIC = {"en": ["Terms of use", ["© 2026 Moshe Haimovich. All rights reserved.", "EV3KIDS is free to use for teaching, learning and personal use.", "You may not copy, modify, translate, distribute, publish on another site, or sell the software or any part of it without written permission from the developer.", "LEGO and MINDSTORMS are trademarks of the LEGO Group. EV3KIDS is not affiliated with or endorsed by LEGO."]], "he": ["תנאי שימוש", ["© 2026 משה חיימוביץ. כל הזכויות שמורות.", "מותר להשתמש ב-EV3KIDS בחינם להוראה, ללמידה ולשימוש אישי.", "אסור להעתיק, לשנות, לתרגם, להפיץ, לפרסם באתר אחר או למכור את התוכנה או חלק ממנה ללא אישור בכתב מהמפתח.", "LEGO ו-MINDSTORMS הם סימנים מסחריים של קבוצת LEGO. ‏EV3KIDS אינה קשורה ל-LEGO ואינה מאושרת על ידה."]], "ar": ["شروط الاستخدام", ["© 2026 موشيه حاييموفيتش. جميع الحقوق محفوظة.", "يُسمح باستخدام EV3KIDS مجانًا للتدريس والتعلّم والاستخدام الشخصي.", "يُمنع نسخ البرنامج أو أي جزء منه أو تعديله أو ترجمته أو توزيعه أو نشره في موقع آخر أو بيعه دون إذن كتابي من المطوّر.", "LEGO وMINDSTORMS علامتان تجاريتان لمجموعة LEGO. ‏EV3KIDS غير مرتبط بشركة LEGO وغير معتمد منها."]], "es": ["Condiciones de uso", ["© 2026 Moshe Haimovich. Todos los derechos reservados.", "EV3KIDS es de uso gratuito para la enseñanza, el aprendizaje y el uso personal.", "No se permite copiar, modificar, traducir, distribuir, publicar en otro sitio ni vender el software ni ninguna parte de él sin permiso por escrito del desarrollador.", "LEGO y MINDSTORMS son marcas comerciales del Grupo LEGO. EV3KIDS no está afiliada ni respaldada por LEGO."]]};
 const ABOUT_MAIL = 'scratchjredu@gmail.com';
 (function(){
   const fill = () => {
@@ -4183,6 +4186,9 @@ const ABOUT_MAIL = 'scratchjredu@gmail.com';
     add('p', 'ab-sub', a.sub); add('p', 'ab-intro', a.intro); add('h3', '', a.head);
     const ul = add('ul', 'ab-list');
     for (const [h, t] of a.items) { const li = document.createElement('li'); const b = document.createElement('b'); b.textContent = h + ':'; li.append(b, document.createTextNode(' ' + t)); ul.appendChild(li); }
+    const lic = ABOUT_LIC[LANG] || ABOUT_LIC.en;
+    add('h3', '', lic[0]);
+    const lp = add('div', 'ab-lic'); for (const s of lic[1]) { const p = document.createElement('p'); p.textContent = s; lp.appendChild(p); }
     const f = add('p', 'ab-credit'); f.append(document.createTextNode(a.credit));
     const m = document.createElement('a'); m.href = 'mailto:' + ABOUT_MAIL; m.textContent = ABOUT_MAIL; m.dir = 'ltr';
     f.append(document.createElement('br'), m);
